@@ -4,7 +4,7 @@
 
 ## 설치와 첫 실행
 
-첫 공개판을 준비하고 있습니다. [릴리스 목록](https://github.com/ojirap-trip/twinkle-release/releases)에 설치 파일이 게시되면 아래 순서로 이용하세요.
+[**Windows 설치 파일 다운로드**](https://github.com/ojirap-trip/twinkle-release/releases/latest/download/TwinkleLab-Setup.exe) · [릴리스 목록과 체크섬](https://github.com/ojirap-trip/twinkle-release/releases)
 
 1. Windows 10 또는 11의 64비트 PC에서 최신 정식 릴리스의 **TwinkleLab-Setup.exe**를 받습니다. GitHub 계정이나 별도 Python 설치는 필요하지 않습니다. .NET Framework 4.8 환경을 기준으로 합니다.
 2. 설치 파일을 실행한 뒤 바탕 화면의 **트윙클 LAB 공개판**을 엽니다. 기본 브라우저에서 내 PC의 `127.0.0.1:8766` 화면이 열립니다.
