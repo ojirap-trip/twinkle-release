@@ -1,6 +1,6 @@
 # 우마지지 · UMA.GG
 
-[공개 버전과 파일 목록](https://github.com/ojirap-trip/twinkle-release/releases) · 포터블 ZIP은 v1.0.1부터 제공합니다.
+[**Windows용 포터블 ZIP 다운로드**](https://github.com/ojirap-trip/twinkle-release/releases/latest/download/UMA.GG-Portable.zip) · [버전별 변경 사항과 체크섬](https://github.com/ojirap-trip/twinkle-release/releases)
 
 코스와 상대 편성을 선택하고 주자와 스킬 조합을 여러 경기에서 비교하는 비공식 시뮬레이션 도구입니다.
 
